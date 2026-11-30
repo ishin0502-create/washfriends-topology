@@ -2,72 +2,72 @@
   "mkt-backend": {
     "status": "good",
     "http": 200,
-    "responseMs": 296,
+    "responseMs": 286,
     "name": "global-washfriends",
     "url": "https://global-washfriends-e2d4sutvaq-as.a.run.app/health",
-    "reason": "HTTP 200, 응답 296ms. 정상 작동 중.",
+    "reason": "HTTP 200, 응답 286ms. 정상 작동 중.",
     "action": "조치 불필요.",
-    "sslDaysLeft": 58
+    "sslDaysLeft": 56
   },
   "roi-backend": {
     "status": "good",
     "http": 200,
-    "responseMs": 374,
+    "responseMs": 326,
     "name": "washfriends-website",
     "url": "https://www.washfriendsglobal.com",
-    "reason": "HTTP 200, 응답 374ms. 정상 작동 중.",
+    "reason": "HTTP 200, 응답 326ms. 정상 작동 중.",
     "action": "조치 불필요.",
-    "sslDaysLeft": 76
+    "sslDaysLeft": 75
   },
   "sns-backend": {
     "status": "good",
     "http": 200,
-    "responseMs": 324,
+    "responseMs": 274,
     "name": "washfriends-backend",
     "url": "https://washfriends-api-185931998309.asia-southeast1.run.app/health",
-    "reason": "HTTP 200, 응답 324ms. 정상 작동 중.",
+    "reason": "HTTP 200, 응답 274ms. 정상 작동 중.",
     "action": "조치 불필요.",
-    "sslDaysLeft": 58
+    "sslDaysLeft": 56
   },
   "kiosk-backend": {
     "status": "good",
     "http": 200,
-    "responseMs": 265,
+    "responseMs": 278,
     "name": "kiosk-backend",
     "url": "https://washfriends-kiosk-api-185931998309.asia-southeast1.run.app/health",
-    "reason": "HTTP 200, 응답 265ms. 정상 작동 중.",
+    "reason": "HTTP 200, 응답 278ms. 정상 작동 중.",
     "action": "조치 불필요.",
-    "sslDaysLeft": 58
+    "sslDaysLeft": 56
   },
   "sns-frontend": {
     "status": "good",
     "http": 200,
-    "responseMs": 354,
+    "responseMs": 116,
     "name": "SNS 주문 폼",
     "url": "https://washfriends-order.web.app",
-    "reason": "HTTP 200, 응답 354ms. 정상 작동 중.",
+    "reason": "HTTP 200, 응답 116ms. 정상 작동 중.",
     "action": "조치 불필요.",
-    "sslDaysLeft": 57
+    "sslDaysLeft": 56
   },
   "kiosk-frontend": {
     "status": "good",
     "http": 200,
-    "responseMs": 111,
+    "responseMs": 51,
     "name": "키오스크 PWA",
     "url": "https://gen-lang-client-0699748870.web.app",
-    "reason": "HTTP 200, 응답 111ms. 정상 작동 중.",
+    "reason": "HTTP 200, 응답 51ms. 정상 작동 중.",
     "action": "조치 불필요.",
-    "sslDaysLeft": 57
+    "sslDaysLeft": 56
   },
   "samsung-web": {
     "status": "good",
     "http": 200,
-    "responseMs": 1613,
+    "responseMs": 2626,
     "name": "samsung-laundry.com",
     "url": "https://www.samsung-laundry.com",
-    "reason": "HTTP 200 정상. 응답 1613ms로 다소 느림.",
+    "reason": "HTTP 200 정상. 응답 2626ms로 다소 느림.",
     "action": "모니터링 지속. 반복 시 메모리/CPU 할당량 점검.",
-    "sslDaysLeft": 70
+    "sslDaysLeft": 69
   },
   "token_health": {
     "fb-page-a": {
@@ -97,7 +97,7 @@
   },
   "dispatch_worker_ok": true,
   "_meta": {
-    "checked": "2026-11-29T08:22:47Z",
+    "checked": "2026-11-30T09:32:03Z",
     "runner": "github-actions"
   }
 }
